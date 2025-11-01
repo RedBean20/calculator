@@ -1,0 +1,107 @@
+
+
+h1 {
+    text-align: center;
+    font-size: 48px;
+    font-family: "Poppins", "Segoe UI", sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    color: #333;
+    background: linear-gradient(90deg, #ff4d4d, #1e90ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+
+.main-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f0f0f0;
+}
+
+
+.calc {
+    width: 400px;
+    height: 600px;
+    padding: 15px;
+    border-radius: 15px;
+    background: linear-gradient(145deg, #4e4e4e, #6d6d6d);
+    box-shadow:
+        8px 8px 20px rgba(0, 0, 0, 0.4),
+        -8px -8px 20px rgba(255, 255, 255, 0.1);
+}
+
+.output {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+
+#screen {
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+    font-size: 48px;
+    text-align: right;
+    color: #333;
+    background: #e0e0e0;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    box-shadow:
+        inset 3px 3px 10px rgba(0, 0, 0, 0.4),
+        inset -3px -3px 10px rgba(255, 255, 255, 0.1);
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 430px;
+    padding: 25px;
+    margin-top: 15px;
+}
+
+.btn {
+    width: 85px;
+    height: 80px;
+    font-size: 24px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    background: #f2f2f2;
+    box-shadow:
+        3px 3px 8px rgba(0, 0, 0, 0.3),
+        -3px -3px 8px rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background: #e0e0e0;
+    transform: translateY(-3px);
+}
+
+.btn:active {
+    background: #d1d1d1;
+    transform: translateY(1px);
+}
+
+.row:last-child .btn {
+    width: 88%;
+    margin-top: 10px;
+    background: #ff4d4d;
+    color: #fff;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.4);
+}
+
+.row:last-child .btn:hover {
+    background: #e60000;
+}
